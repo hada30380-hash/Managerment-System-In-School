@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    var cards = new[]
+    {
+        ("Student", "Students", (int)ViewBag.Students, "primary"),
+        ("Teacher", "Teachers", (int)ViewBag.Teachers, "success"),
+        ("Parent", "Parents", (int)ViewBag.Parents, "warning"),
+        ("Department", "Departments", (int)ViewBag.Departments, "danger")
+    };
+}
+
+<div class="row g-3">
+    @foreach (var (controller, title, count, color) in cards)
+    {
+        <div class="col-sm-6 col-xl-3">
+            <a asp-controller="@controller" asp-action="Index" class="card text-white bg-@color text-decoration-none">
+                <div class="card-body">
+                    <div>@title</div>
+                    <div class="display-6">@count</div>
+                </div>
+            </a>
+        </div>
+    }
+</div>

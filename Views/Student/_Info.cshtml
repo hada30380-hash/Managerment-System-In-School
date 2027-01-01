@@ -1,0 +1,25 @@
+﻿@model Project_School.Models.Student
+
+@if (!string.IsNullOrEmpty(Model.StudentUrl))
+{
+    <img src="@Model.StudentUrl" alt="@Model.FullNameEn" width="150" class="img-thumbnail mb-3" />
+}
+
+<dl class="row">
+    <dt class="col-sm-3">Student Code</dt>
+    <dd class="col-sm-9">@Model.StudentCode</dd>
+    <dt class="col-sm-3">Khmer Name</dt>
+    <dd class="col-sm-9">@Model.FullNameKh</dd>
+    <dt class="col-sm-3">English Name</dt>
+    <dd class="col-sm-9">@Model.FullNameEn</dd>
+    <dt class="col-sm-3">Gender</dt>
+    <dd class="col-sm-9">@Model.Gender</dd>
+    <dt class="col-sm-3">Date of Birth</dt>
+    <dd class="col-sm-9">@Model.DateOfBirth.ToString("yyyy-MM-dd")</dd>
+    <dt class="col-sm-3">Email</dt>
+    <dd class="col-sm-9">@Model.Email</dd>
+    <dt class="col-sm-3">Address</dt>
+    <dd class="col-sm-9">@Model.Address</dd>
+    <dt class="col-sm-3">Father</dt>
+    <dd class="col-sm-9">@Model.Parent?.FatherName</dd>
+</dl>

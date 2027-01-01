@@ -1,0 +1,9 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Department Details";
+}
+
+<partial name="_Info" model="Model" />
+
+<a asp-action="Edit" asp-route-id="@Model.DepartmentId" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

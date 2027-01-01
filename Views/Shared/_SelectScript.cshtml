@@ -1,0 +1,15 @@
+﻿<script>
+    const rows = document.querySelectorAll('tr[data-id]');
+
+    rows.forEach(row => {
+        row.addEventListener('click', () => {
+            rows.forEach(r => r.classList.remove('table-primary'));
+            row.classList.add('table-primary');
+
+            document.querySelectorAll('.row-action').forEach(btn => {
+                btn.setAttribute('href', btn.getAttribute('data-url') + '/' + row.getAttribute('data-id'));
+                btn.classList.remove('disabled');
+            });
+        });
+    });
+</script>

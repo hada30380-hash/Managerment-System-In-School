@@ -1,0 +1,38 @@
+﻿@model IEnumerable<Parent>
+@{
+    ViewData["Title"] = "Parents";
+}
+
+<partial name="_Toolbar" />
+
+<div class="table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>Father</th>
+                <th>Mother</th>
+                <th>Guardian</th>
+                <th>Phone</th>
+                <th>Occupation</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr data-id="@item.ParentId" style="cursor:pointer">
+                    <td>@item.FatherName</td>
+                    <td>@item.MotherName</td>
+                    <td>@item.GuardianName</td>
+                    <td>@item.Phone</td>
+                    <td>@item.Occupation</td>
+                    <td>@item.Address</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+@section Scripts {
+    <partial name="_SelectScript" />
+}

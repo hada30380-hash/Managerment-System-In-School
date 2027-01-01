@@ -1,0 +1,25 @@
+﻿@model Teacher
+
+@if (!string.IsNullOrEmpty(Model.TeacherUrl))
+{
+    <img src="@Model.TeacherUrl" alt="photo" width="150" class="img-thumbnail mb-3" />
+}
+
+<dl class="row">
+    <dt class="col-sm-3">Name</dt>
+    <dd class="col-sm-9">@Model.FullName</dd>
+    <dt class="col-sm-3">Gender</dt>
+    <dd class="col-sm-9">@Model.Gender</dd>
+    <dt class="col-sm-3">Date of Birth</dt>
+    <dd class="col-sm-9">@Model.DateOfBirth.ToString("yyyy-MM-dd")</dd>
+    <dt class="col-sm-3">Phone</dt>
+    <dd class="col-sm-9">@Model.PhoneNumber</dd>
+    <dt class="col-sm-3">Email</dt>
+    <dd class="col-sm-9">@Model.Email</dd>
+    <dt class="col-sm-3">Address</dt>
+    <dd class="col-sm-9">@Model.Address</dd>
+    <dt class="col-sm-3">Department</dt>
+    <dd class="col-sm-9">@Model.Departments?.DepartmentName</dd>
+    <dt class="col-sm-3">Type</dt>
+    <dd class="col-sm-9">@Model.TeacherTypes?.TeacherTypeName</dd>
+</dl>

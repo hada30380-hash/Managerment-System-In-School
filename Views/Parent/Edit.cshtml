@@ -1,0 +1,17 @@
+﻿@model Parent
+@{
+    ViewData["Title"] = "Edit Parent";
+}
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="ParentId" />
+    <partial name="_Form" model="Model" />
+    <div class="mt-3">
+        <button type="submit" class="btn btn-primary">Update</button>
+        <a asp-action="Index" class="btn btn-secondary">Back</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

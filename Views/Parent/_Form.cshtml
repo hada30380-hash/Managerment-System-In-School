@@ -1,0 +1,41 @@
+﻿@model Parent
+
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<div class="row g-3">
+    <div class="col-md-6">
+        <label asp-for="FatherName" class="form-label">Father Name</label>
+        <input asp-for="FatherName" class="form-control" />
+        <span asp-validation-for="FatherName" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="MotherName" class="form-label">Mother Name</label>
+        <input asp-for="MotherName" class="form-control" />
+        <span asp-validation-for="MotherName" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="GuardianName" class="form-label">Guardian Name</label>
+        <input asp-for="GuardianName" class="form-control" />
+        <span asp-validation-for="GuardianName" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Phone" class="form-label">Phone</label>
+        <input asp-for="Phone" class="form-control" />
+        <span asp-validation-for="Phone" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Occupation" class="form-label">Occupation</label>
+        <input asp-for="Occupation" class="form-control" />
+        <span asp-validation-for="Occupation" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="NationalID" class="form-label">National ID</label>
+        <input asp-for="NationalID" class="form-control" />
+        <span asp-validation-for="NationalID" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Address" class="form-label">Address</label>
+        <input asp-for="Address" class="form-control" />
+        <span asp-validation-for="Address" class="text-danger"></span>
+    </div>
+</div>

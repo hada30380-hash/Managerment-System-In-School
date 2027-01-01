@@ -1,0 +1,43 @@
+﻿@model IEnumerable<Student>
+@{
+    ViewData["Title"] = "Students";
+}
+
+<partial name="_Toolbar" />
+
+<div class="table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>Photo</th>
+                <th>Code</th>
+                <th>Khmer Name</th>
+                <th>English Name</th>
+                <th>Gender</th>
+                <th>Date of Birth</th>
+                <th>Father</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr data-id="@item.StudentId" style="cursor:pointer">
+                    <td>@if (!string.IsNullOrEmpty(item.StudentUrl)) {
+                        <img src="@item.StudentUrl" alt="photo" width="50" height="50" class="rounded" style="object-fit:cover" />
+                    }
+                </td>
+                <td>@item.StudentCode</td>
+                <td>@item.FullNameKh</td>
+                <td>@item.FullNameEn</td>
+                <td>@item.Gender</td>
+                <td>@item.DateOfBirth.ToString("yyyy-MM-dd")</td>
+                <td>@item.Parent?.FatherName</td>
+            </tr>
+        }
+    </tbody>
+</table>
+</div>
+
+@section Scripts {
+    <partial name="_SelectScript" />
+}

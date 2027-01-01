@@ -1,0 +1,19 @@
+﻿@model AppUser
+@{
+    ViewData["Title"] = "Details User";
+}
+
+@if (!string.IsNullOrEmpty(Model.Image))
+{
+    <img src="@Model.Image" alt="photo" width="120" class="img-thumbnail mb-3" />
+}
+
+<dl class="row">
+    <dt class="col-sm-3">Username</dt>
+    <dd class="col-sm-9">@Model.UserName</dd>
+    <dt class="col-sm-3">Role</dt>
+    <dd class="col-sm-9">@Model.Role</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model.AppUserId" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>
